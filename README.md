@@ -57,13 +57,6 @@
 </p>
 
 ---
-
-### 🎯 Currently Working On
-
-- 📖 25 beginner-to-intermediate LeetCode problems for DSA foundations
-- ☁️ Google Cloud Skill Badges & Copilot/Agentic AI certifications
-- 🎬 Building a content creation presence on YouTube & Instagram
-
 ---
 
 <p align="center"><i>Thanks for visiting my profile! ⭐ Feel free to explore my repos and connect with me.</i></p>
